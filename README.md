@@ -29,3 +29,11 @@
 
 ## 📄 License
 Free sample chart in `samples/` is provided for personal reference under MIT License. Full 5-page high-resolution PDF pack is licensed per user via Gumroad.
+
+---
+
+## 🎁 Free Downloads ($0+) & All-in-One Bundle (Save 38%)
+
+- **FREE ($0+) 1-Page Pipe Schedule & Fluid Velocity Cheat Sheet (A4 PDF):** [Download Free on Gumroad](https://1057036401665.gumroad.com/l/qynjch)
+- **FREE ($0+) Pipe Sizing & Velocity Calculator (Excel Lite, Zero-Macro):** [Download Free on Gumroad](https://1057036401665.gumroad.com/l/vhqvg)
+- **🔥 Complete Mechanical & Piping Engineer Master Bundle (3-in-1 — $29, Save 38%):** [Get AutoCAD LISP + 10-in-1 Excel + 5-in-1 PDF](https://1057036401665.gumroad.com/l/tdtmj)
