@@ -34,6 +34,8 @@ Free sample chart in `samples/` is provided for personal reference under MIT Lic
 
 ## 🎁 Free Downloads ($0+) & All-in-One Bundle (Save 38%)
 
+- **🌐 FREE Online Engineering Calculators (Pipe, Bolt, ISO 286, Pump):** [Open Web App](https://chang-gi-kim.github.io/engineering-tools/)
 - **FREE ($0+) 1-Page Pipe Schedule & Fluid Velocity Cheat Sheet (A4 PDF):** [Download Free on Gumroad](https://1057036401665.gumroad.com/l/qynjch)
 - **FREE ($0+) Pipe Sizing & Velocity Calculator (Excel Lite, Zero-Macro):** [Download Free on Gumroad](https://1057036401665.gumroad.com/l/vhqvg)
-- **🔥 Complete Mechanical & Piping Engineer Master Bundle (3-in-1 — $29, Save 38%):** [Get AutoCAD LISP + 10-in-1 Excel + 5-in-1 PDF](https://1057036401665.gumroad.com/l/tdtmj)
+- **$5 DFM/DFA Design Review Checklist Pack (100-Item Excel + A4 PDF, EN+KR):** [Get It on Gumroad](https://1057036401665.gumroad.com/l/pzknjl)
+- **🔥 Complete Mechanical & Piping Engineer Master Bundle (3-in-1 — $29, Save 38%):** [Get AutoCAD LISP + 10-in-1 Excel + 5-in-1 PDF](https://1057036401665.gumroad.com/l/tdtmj) *(Use code `WELCOME20` for an extra 20% off!)*
